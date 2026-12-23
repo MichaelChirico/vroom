@@ -1,11 +1,10 @@
-pandoc: 2.14.2
-pkgdown: 2.0.6
+pandoc: 3.8.3
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   benchmarks: benchmarks.html
   vroom: vroom.html
-last_built: 2022-09-30T15:58Z
+last_built: 2026-12-23T19:12Z
 urls:
-  reference: https://vroom.r-lib.org/reference
-  article: https://vroom.r-lib.org/articles
-
+  reference: https://vroom.tidyverse.org/reference
+  article: https://vroom.tidyverse.org/articles
